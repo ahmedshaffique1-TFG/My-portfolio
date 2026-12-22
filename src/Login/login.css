@@ -1,0 +1,109 @@
+/* Main Container: Form ko screen ke center mein lane ke liye */
+.main-container {
+  min-height: 85vh;
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Login Card Styling */
+.main-container form {
+  background-color: #1e293b;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 38px;
+  border-radius: 16px;
+  border: 1px solid #334155;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Extra <br> tags ko hide karna taake spacing clean rahe */
+.main-container form br {
+  display: none;
+}
+
+/* Heading ("Login") */
+.main-container form h1 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #f8fafc;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Subtitle ("Please,Enter your credentials.") */
+.main-container form p {
+  font-size: 14px;
+  color: #94a3b8;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Labels */
+.main-container label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #cbd5e1;
+  margin-bottom: 8px;
+  text-transform: capitalize; /* "password:" ko "Password:" dikhane ke liye */
+}
+
+/* Input Fields */
+.main-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  background-color: #0f172a;
+  border: 1.5px solid #334155;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #f8fafc;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Placeholder Color */
+.main-container input::placeholder {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Input Focus Glow Effect */
+.main-container input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.submit-btn:active {
+  transform: scale(0.98);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .main-container form {
+    padding: 30px 24px;
+  }
+}
