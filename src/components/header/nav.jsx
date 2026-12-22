@@ -29,7 +29,7 @@ function NavBar() {
       </div>
 
       <nav className="navigation-div">
-        <NavLink to="/" className={({ isActive }) => (isActive ? "nav-item active" : "nav-item")}>
+        <NavLink to="/My-portfolio" className={({ isActive }) => (isActive ? "nav-item active" : "nav-item")}>
           Home
         </NavLink>
 
