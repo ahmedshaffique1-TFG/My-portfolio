@@ -1,5 +1,5 @@
 import './App.css'
-import { BrowserRouter, Route, Routes} from 'react-router-dom'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Home from './Home page/home'
 import About from './About page/about'
 import Contact from './Contact page/contact'
@@ -11,25 +11,25 @@ import Projects from './Project/project'
 
 
 function App() {
-   
-  
+
+
   return (
     <>
-            
+
       <BrowserRouter>
-      <Alert/>
-        <NavBar/>
+        <Alert />
+        <NavBar />
         <Routes>
-  
-          <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-             <Route path="/contact" element={<Contact />} />
-                   <Route path="/login" element={<Login />} />
-                   <Route path="/projects" element={<Projects />} />
+
+          <Route index path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/projects" element={<Projects />} />
         </Routes>
-        <Footer/>
+        <Footer />
       </BrowserRouter>
-  </>
+    </>
   )
 }
 
