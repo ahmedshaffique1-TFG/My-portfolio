@@ -23,7 +23,7 @@ function NavBar() {
   return (
     <header className="navbar-header">
       <div className="favicon-div" onClick={() => navigate("/")}>
-        <img src="/favicon.svg" className="react-logo" alt="Portfolio logo" />
+        <img src="favicon.svg" className="react-logo" alt="Portfolio logo" />
         <h1>Portfolio</h1>
       </div>
 
