@@ -45,7 +45,8 @@ font-weight: bolder;
 /* Buttons */
 .btn-login,
 .btn-primary {
-  background-color: #2563eb;
+  background-color: #38bdf8;
+  
   color: #ffffff;
   border: none;
   padding: 10px 22px;
@@ -58,7 +59,7 @@ font-weight: bolder;
 
 .btn-login:hover,
 .btn-primary:hover {
-  background-color: #1d4ed8;
+  background-color:  #38bdf8;
   transform: translateY(-2px);
 }
 
@@ -107,6 +108,9 @@ font-weight: bolder;
 
 .hero-content {
   max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .badge {
@@ -125,11 +129,18 @@ font-weight: bolder;
   font-weight: 800;
   line-height: 1.2;
   margin-bottom: 10px;
-  color: red;
+  color: goldenrod;
 }
-
+.Profile-Pic{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 1px solid white;
+  display: block;
+  text-align: center;
+}
 .highlight {
-  color: #38bdf8;
+  color: goldenrod;
 }
 
 .hero-content h2 {

@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import "./home.css";
-
+import logo from '../assets/IMG-20261124-WA0056.jpg';
 function Home() {
   const navigate = useNavigate();
   const [user, setUser] = useState(null);
@@ -22,6 +22,7 @@ function Home() {
       <main className="hero-section">
         <div className="hero-content">
           <span className="badge">Available for Freelance Work</span>
+           <img src={logo}  className="Profile-Pic" alt="Portfolio logo" />
           <h1>
             Hi, I'm Ahmed Shafique
           </h1>

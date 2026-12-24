@@ -36,7 +36,10 @@
   color: #f8fafc;
   letter-spacing: 0.5px;
 }
-
+.favicon-div img{
+  border-radius: 50%;
+  border: 1px solid white;
+}
 /* Navigation Links Container */
 .navigation-div {
   display: flex;
