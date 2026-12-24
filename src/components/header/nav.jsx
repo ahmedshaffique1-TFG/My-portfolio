@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { NavLink, useNavigate, useLocation } from "react-router-dom";
 import "./nav.css";
 import toast from "react-hot-toast";
-import logo from '../../assets/vite.svg';
+import logo from '../../assets/IMG-20261124-WA0056.jpg';
 
 function NavBar() {
   const [user, setUser] = useState(null);
